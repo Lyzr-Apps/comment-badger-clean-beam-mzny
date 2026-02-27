@@ -1,0 +1,94 @@
+{
+  "agent_name": "TubeStreak Gamification Engine",
+  "agent_id": "69a1ec7ea88179f302efa049",
+  "description": "AI agent that powers a YouTube comment gamification platform - generates daily comment challenges, analyzes comment quality, awards XP and badges, tracks engagement streaks, creates leaderboards, and provides personalized engagement tips",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_type": "string",
+    "challenge": {
+      "title": "string",
+      "description": "string",
+      "difficulty": "string",
+      "bonus_xp": "string",
+      "video_topic": "string",
+      "time_limit": "string",
+      "hints": "string"
+    },
+    "score": {
+      "originality": "string",
+      "relevance": "string",
+      "engagement_potential": "string",
+      "creativity": "string",
+      "total_xp": "string",
+      "streak_multiplier": "string",
+      "final_xp": "string",
+      "feedback": "string",
+      "badges_earned": "string"
+    },
+    "stats": {
+      "username": "string",
+      "level": "string",
+      "total_xp": "string",
+      "current_streak": "string",
+      "longest_streak": "string",
+      "total_comments": "string",
+      "average_score": "string",
+      "badges": "string",
+      "next_level_xp": "string",
+      "rank": "string"
+    },
+    "leaderboard": "string",
+    "tips": {
+      "weak_areas": "string",
+      "tip_list": "string",
+      "motivation": "string",
+      "next_goal": "string"
+    },
+    "message": "string"
+  },
+  "example_response": {
+    "action_type": "The type of action performed: challenge, score, stats, leaderboard, tips",
+    "challenge": {
+      "title": "Challenge title",
+      "description": "Detailed challenge description",
+      "difficulty": "easy, medium, or hard",
+      "bonus_xp": "Bonus XP for completing this challenge",
+      "video_topic": "The video topic this challenge is about",
+      "time_limit": "Suggested time to complete",
+      "hints": "Comma-separated hints for the challenge"
+    },
+    "score": {
+      "originality": "Originality score 0-25",
+      "relevance": "Relevance score 0-25",
+      "engagement_potential": "Engagement potential score 0-25",
+      "creativity": "Creativity score 0-25",
+      "total_xp": "Total XP earned",
+      "streak_multiplier": "Current streak multiplier",
+      "final_xp": "XP after multiplier",
+      "feedback": "Detailed feedback on the comment",
+      "badges_earned": "Comma-separated list of any new badges earned"
+    },
+    "stats": {
+      "username": "Display username",
+      "level": "Current level name",
+      "total_xp": "Total accumulated XP",
+      "current_streak": "Current daily streak count",
+      "longest_streak": "Longest streak ever",
+      "total_comments": "Total comments scored",
+      "average_score": "Average comment score",
+      "badges": "Comma-separated list of earned badges",
+      "next_level_xp": "XP needed for next level",
+      "rank": "Community rank position"
+    },
+    "leaderboard": "JSON string array of leaderboard entries with rank, username, xp, level, streak fields",
+    "tips": {
+      "weak_areas": "Comma-separated areas needing improvement",
+      "tip_list": "JSON string array of tip objects with area and tip fields",
+      "motivation": "Motivational message",
+      "next_goal": "Suggested next goal to work toward"
+    },
+    "message": "A fun, encouraging message to the user"
+  }
+}

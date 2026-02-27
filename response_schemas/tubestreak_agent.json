@@ -1,0 +1,50 @@
+{
+  "agent_name": "TubeStreak Gamification Engine",
+  "agent_id": "69a1ec7ea88179f302efa049",
+  "agent_type": "json",
+  "accessor": "result.response.result",
+  "has_module_outputs": false,
+  "schema": {
+    "action_type": "string",
+    "challenge": {
+      "title": "string",
+      "description": "string",
+      "difficulty": "string",
+      "bonus_xp": "string",
+      "video_topic": "string",
+      "time_limit": "string",
+      "hints": "string"
+    },
+    "score": {
+      "originality": "string",
+      "relevance": "string",
+      "engagement_potential": "string",
+      "creativity": "string",
+      "total_xp": "string",
+      "streak_multiplier": "string",
+      "final_xp": "string",
+      "feedback": "string",
+      "badges_earned": "string"
+    },
+    "stats": {
+      "username": "string",
+      "level": "string",
+      "total_xp": "string",
+      "current_streak": "string",
+      "longest_streak": "string",
+      "total_comments": "string",
+      "average_score": "string",
+      "badges": "string",
+      "next_level_xp": "string",
+      "rank": "string"
+    },
+    "leaderboard": "string (JSON array)",
+    "tips": {
+      "weak_areas": "string",
+      "tip_list": "string (JSON array)",
+      "motivation": "string",
+      "next_goal": "string"
+    },
+    "message": "string"
+  }
+}
